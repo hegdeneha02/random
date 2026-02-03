@@ -71,7 +71,7 @@ def decipher_action():
         return
 
     if not key.isalpha():
-        messagebox.showerror("Error", "Key must contain letters only")
+        messagebox.showerror("Error", "Key must contain letters only error")
         return
 
     output_text.delete("1.0", tk.END)

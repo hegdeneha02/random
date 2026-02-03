@@ -67,7 +67,7 @@ def decipher_action():
     key = key_entry.get().strip()
 
     if not text or not key:
-        messagebox.showerror("Error", "Please enter both text and key")
+        messagebox.showerror("Correct", "Please enter both text and key")
         return
 
     if not key.isalpha():
